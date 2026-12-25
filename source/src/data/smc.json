@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "name": "Mr. Sohan Lal Gupta",
+    "guardian": "Lt. Sh. Ramkishan Gupta",
+    "designation": "President",
+    "occupation": "Retired Teacher",
+    "address": "H.No.708, Sector-19, Fbd.",
+    "phone": "9810077972"
+  },
+  {
+    "id": 2,
+    "name": "Mr. Yogesh Kaushik",
+    "guardian": "Mr. Nawal Kaushik",
+    "designation": "Principal Secretary",
+    "occupation": "Principal, M.P.School, Sec-37, Fbd",
+    "address": "H.NO. 125/5, Brahman wadha, Ballabgarh",
+    "phone": "9717583270"
+  },
+  {
+    "id": 3,
+    "name": "Mrs. Megha Garg",
+    "guardian": "Mr. Prashant Garg",
+    "designation": "Parents Member",
+    "occupation": "House wife",
+    "address": "H.No.304, Sarai khawaja, Fbd.",
+    "phone": "9810921041"
+  },
+  {
+    "id": 4,
+    "name": "Mr. Gaurav Bansal",
+    "guardian": "Mr. Rajender Bansal",
+    "designation": "Parents Member",
+    "occupation": "Service",
+    "address": "H.NO. 04, GALI NO. 28, M.BAND N.D",
+    "phone": "7503448486"
+  },
+  {
+    "id": 5,
+    "name": "Mrs. Sonu Khanna",
+    "guardian": "Mr. Yogesh Kumar",
+    "designation": "Teacher Representative",
+    "occupation": "Teacher in M.P.School, Sec-37, FBD",
+    "address": "H.NO. 94/19, FBD",
+    "phone": "9811985648"
+  },
+  {
+    "id": 6,
+    "name": "Mrs. Shilpa Sidana",
+    "guardian": "Mr. Sanjeev Sidanal",
+    "designation": "Teacher Representative",
+    "occupation": "Teacher in M.P.School, Sec-37, FBD",
+    "address": "T-4/805, RPS Savana, sec-88, FBD",
+    "phone": "8800470576"
+  },
+  {
+    "id": 7,
+    "name": "Mr. Yad Ram Gurjar",
+    "guardian": "Mr. Bhoor Singh",
+    "designation": "Member, Teacher of other school",
+    "occupation": "Teacher",
+    "address": "H.NO. 628/31, FBD",
+    "phone": "9971410550"
+  },
+  {
+    "id": 8,
+    "name": "Mrs. Meena Takhural",
+    "guardian": "Mr. Rakesh Takhural",
+    "designation": "Member, Teacher of other school",
+    "occupation": "Teacher",
+    "address": "H.NO. 1566/15, FBD",
+    "phone": "8447706284"
+  },
+  {
+    "id": 9,
+    "name": "Mr. O. P. sharma",
+    "guardian": "Mr. Jagan Nath Shastri",
+    "designation": "Member to be nominated by the board",
+    "occupation": "Retire Principal",
+    "address": "H.NO. 1868/47, Gurgaon",
+    "phone": "9971933006"
+  },
+  {
+    "id": 10,
+    "name": "Mrs. Kavita",
+    "guardian": "Mr. Vipin sharma",
+    "designation": "Member to be nominated by the board",
+    "occupation": "Principal in Deeksha Public School, Sec-91, FBD",
+    "address": "H.NO. 108/5, Anrjoda mor, FBD",
+    "phone": "8587042528"
+  },
+  {
+    "id": 11,
+    "name": "Mr. Satpal",
+    "guardian": "Mr. Kishan Sahya",
+    "designation": "Society Member",
+    "occupation": "Farmer",
+    "address": "Vill - Sehat Pur, FBD",
+    "phone": "9873360177"
+  }
+]

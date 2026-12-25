@@ -1,0 +1,762 @@
+[
+  {
+    "id": 1,
+    "name": "Mr. Yogesh Kaushik",
+    "guardian": "Mr. Nawal Kaushik",
+    "qualification": "M.A. B.Ed",
+    "post": "Principal",
+    "category": "Leadership"
+  },
+  {
+    "id": 2,
+    "name": "Ms. Sarika Singh",
+    "guardian": "Sh. Rakam Singh",
+    "qualification": "M.A, B.Ed",
+    "post": "P.G.T.(Hindi)",
+    "category": "PGT"
+  },
+  {
+    "id": 3,
+    "name": "Mrs. Roopam Saini",
+    "guardian": "Sh. Ashish Kumar",
+    "qualification": "M.A, B.Ed",
+    "post": "P.G.T.(Pol.Sc.)",
+    "category": "PGT"
+  },
+  {
+    "id": 4,
+    "name": "Mrs. Chhavi Sharma",
+    "guardian": "Sh. Deepak Kumar Sharma",
+    "qualification": "M.A.B.Ed.",
+    "post": "P.G.T.(History)",
+    "category": "PGT"
+  },
+  {
+    "id": 5,
+    "name": "Mrs. Ekta Taneja",
+    "guardian": "Sh. Dheeraj Taneja",
+    "qualification": "M.A. B.Ed",
+    "post": "P.G.T(Eco)",
+    "category": "PGT"
+  },
+  {
+    "id": 6,
+    "name": "Mr. Pawan Kumar",
+    "guardian": "Sh. Hari Singh",
+    "qualification": "M.A.B.Ed.",
+    "post": "P.G.T.(Eco)",
+    "category": "PGT"
+  },
+  {
+    "id": 7,
+    "name": "Mr. Anshul Kumar",
+    "guardian": "Sh. Ratan Singh",
+    "qualification": "M.Sc.B.Ed.",
+    "post": "P.G.T. (Maths)",
+    "category": "PGT"
+  },
+  {
+    "id": 8,
+    "name": "Mrs. Divya Singh",
+    "guardian": "Mr. Anurag Singh",
+    "qualification": "M.A.B.Ed",
+    "post": "P.G.T.(English)",
+    "category": "PGT"
+  },
+  {
+    "id": 9,
+    "name": "Mrs. Yashodhra Rani",
+    "guardian": "Sh. Vineet Goyal",
+    "qualification": "M.Com, B.Ed",
+    "post": "P.G.T.(Comm.)",
+    "category": "PGT"
+  },
+  {
+    "id": 10,
+    "name": "Mr. Rajesh Kumar Sharma",
+    "guardian": "Sh. Hardayal Sharma",
+    "qualification": "B.Sc.M.Ed.",
+    "post": "T.G.T (Maths)",
+    "category": "TGT"
+  },
+  {
+    "id": 11,
+    "name": "Mrs Seema Garg",
+    "guardian": "Sh Rajesh Garg",
+    "qualification": "M.A. B.Ed",
+    "post": "T.G.T (Hindi)",
+    "category": "TGT"
+  },
+  {
+    "id": 12,
+    "name": "Mr Surendra Kumar Das",
+    "guardian": "Sh Baidya Nath Lal Das",
+    "qualification": "B.Sc.Dep. In Fine Art",
+    "post": "T.G.T ( Drawing)",
+    "category": "TGT"
+  },
+  {
+    "id": 13,
+    "name": "Mrs Rachna Gupta",
+    "guardian": "Sh Dheeraj Gupta",
+    "qualification": "B.Com. B.Ed.",
+    "post": "T.G.T (SST)",
+    "category": "TGT"
+  },
+  {
+    "id": 14,
+    "name": "Mrs. Rajashree Mahapatra",
+    "guardian": "Sh. Shailendra Mahapatra",
+    "qualification": "M.A. B.Ed",
+    "post": "T.G.T(SKT)",
+    "category": "TGT"
+  },
+  {
+    "id": 15,
+    "name": "Mrs. Mahendra Choudhary",
+    "guardian": "Sh. Sanjeev Balweda",
+    "qualification": "M.A. B.Ed, PHD",
+    "post": "T.G.T.(SKT)",
+    "category": "TGT"
+  },
+  {
+    "id": 16,
+    "name": "Mrs. Parveen Bano",
+    "guardian": "Sh. Manzoor Aalam Khan",
+    "qualification": "M.A, B.Ed",
+    "post": "T.G.T(Eng.)",
+    "category": "TGT"
+  },
+  {
+    "id": 17,
+    "name": "Mrs. Geeta Joshi",
+    "guardian": "Sh. Damodar Joshi",
+    "qualification": "M.A, B.Ed",
+    "post": "T.G.T(Eng.)",
+    "category": "TGT"
+  },
+  {
+    "id": 18,
+    "name": "Mrs. Sonu Aggarwal",
+    "guardian": "sh. Vikas Gupta",
+    "qualification": "B.Sc, B.Ed",
+    "post": "T.G.T(Maths)",
+    "category": "TGT"
+  },
+  {
+    "id": 19,
+    "name": "Mrs. Anita Rani",
+    "guardian": "Sh. Sushil Kumar",
+    "qualification": "B.Sc.B.Ed.",
+    "post": "T.G.T.(Maths)",
+    "category": "TGT"
+  },
+  {
+    "id": 20,
+    "name": "Mrs. Janki Bhakuni",
+    "guardian": "Sh. Rakesh Bhakuni",
+    "qualification": "M.A, B.Ed",
+    "post": "T.G.T.(Eng.)",
+    "category": "TGT"
+  },
+  {
+    "id": 21,
+    "name": "Mrs. Madhu Bala",
+    "guardian": "Sh. Mukesh Kumar",
+    "qualification": "B.Sc B.Ed",
+    "post": "T.G.T(Sc.)",
+    "category": "TGT"
+  },
+  {
+    "id": 22,
+    "name": "Mrs.Shobhana Sirohi",
+    "guardian": "Sh. Sudeep Negi",
+    "qualification": "M.A, B.Ed",
+    "post": "T.G.T.(Eng.)",
+    "category": "TGT"
+  },
+  {
+    "id": 23,
+    "name": "Mrs. Preeti Manglotra",
+    "guardian": "Sh. Jagdeep Manglotra",
+    "qualification": "M.A. B.Ed",
+    "post": "T.G.T.(Sst)",
+    "category": "TGT"
+  },
+  {
+    "id": 24,
+    "name": "Mrs. Sarita",
+    "guardian": "Sh. Gaurav Sharma",
+    "qualification": "B.A. B.Ed",
+    "post": "T.G.T.(Sst)",
+    "category": "TGT"
+  },
+  {
+    "id": 25,
+    "name": "Mrs. Shilpi pandey",
+    "guardian": "Sh. Aditya Pandey",
+    "qualification": "M.Sc.B.Ed.",
+    "post": "T.G.T(Sc.)",
+    "category": "TGT"
+  },
+  {
+    "id": 26,
+    "name": "Mrs. Parul Ojha",
+    "guardian": "Sh. Ranjan Ojha",
+    "qualification": "B.A.B.Ed.",
+    "post": "T.G.T(Eng.)",
+    "category": "TGT"
+  },
+  {
+    "id": 27,
+    "name": "Ms. Anju Rawat",
+    "guardian": "Sh. Birender Singh",
+    "qualification": "B.Sc.B.Ed.",
+    "post": "T.G.T(Maths)",
+    "category": "TGT"
+  },
+  {
+    "id": 28,
+    "name": "Mrs. Ritu Mathur",
+    "guardian": "Sh. Mohit mathur",
+    "qualification": "M.A, B.Ed",
+    "post": "T.G.T.(Eng.)",
+    "category": "TGT"
+  },
+  {
+    "id": 29,
+    "name": "Mrs. Manisha Bansal",
+    "guardian": "Sh. Amit Bansal",
+    "qualification": "M.Sc B.Ed",
+    "post": "T.G.T( Sc.)",
+    "category": "TGT"
+  },
+  {
+    "id": 30,
+    "name": "Mrs. Shilpa Sidana",
+    "guardian": "Sh.Sanjeev Sidana",
+    "qualification": "M.A, B.Ed.",
+    "post": "T.G.T.(Sst)",
+    "category": "TGT"
+  },
+  {
+    "id": 31,
+    "name": "Ms. Kajal",
+    "guardian": "Mr. Ramesh Pun",
+    "qualification": "B,Sc. B.Ed",
+    "post": "T.G.T( Sc.)",
+    "category": "TGT"
+  },
+  {
+    "id": 32,
+    "name": "Mrs. Reena Rani",
+    "guardian": "Mr. Avinash Verma",
+    "qualification": "M.A.M.Ed",
+    "post": "T.G.T (Hindi)",
+    "category": "TGT"
+  },
+  {
+    "id": 33,
+    "name": "Mrs. Seema",
+    "guardian": "Mr. Joginder Parashar",
+    "qualification": "B.A B.Ed",
+    "post": "T.G.T(SKT)",
+    "category": "TGT"
+  },
+  {
+    "id": 34,
+    "name": "Mrs. Jagriti Garg",
+    "guardian": "Mr. Sanjay Kumar Garg",
+    "qualification": "M. A.B.Ed",
+    "post": "T.G.T (Hindi)",
+    "category": "TGT"
+  },
+  {
+    "id": 35,
+    "name": "Mrs. Shilpi",
+    "guardian": "Mr. Pawan Kumar",
+    "qualification": "M. A.B.Ed",
+    "post": "T.G.T.(Music)",
+    "category": "TGT"
+  },
+  {
+    "id": 36,
+    "name": "Mrs. Parul Sharma",
+    "guardian": "Mr. Deepak Sharma",
+    "qualification": "B.A, B.Ed",
+    "post": "T.G.T (SST)",
+    "category": "TGT"
+  },
+  {
+    "id": 37,
+    "name": "Mr. Anil Kumar",
+    "guardian": "Mr. Rajender Singh",
+    "qualification": "M.Sc B.Ed",
+    "post": "T.G.T( Sc.)",
+    "category": "TGT"
+  },
+  {
+    "id": 38,
+    "name": "Ms. Chhavi Saini",
+    "guardian": "Mr. Amarjeet Singh",
+    "qualification": "B.Sc. B.Ed",
+    "post": "T.G.T( Sc.)",
+    "category": "TGT"
+  },
+  {
+    "id": 39,
+    "name": "Mr. Sunil",
+    "guardian": "Mr. Kanhiaya Lal",
+    "qualification": "B.Sc B.Ed",
+    "post": "T.G.T.(Maths)",
+    "category": "TGT"
+  },
+  {
+    "id": 40,
+    "name": "Mrs. Geetanjali Chaturvedi",
+    "guardian": "Mr. Somendra Chaturvedi",
+    "qualification": "M.A.B.Ed",
+    "post": "T.G.T.( Hindi)",
+    "category": "TGT"
+  },
+  {
+    "id": 41,
+    "name": "Ms. Jayshree Pant",
+    "guardian": "Mr. Rajendra Prashad Pant",
+    "qualification": "M.A. B.Ed",
+    "post": "T.G.T(S.St)",
+    "category": "TGT"
+  },
+  {
+    "id": 42,
+    "name": "Mrs. Anjali Chauhan",
+    "guardian": "Mr. Ajay kumar",
+    "qualification": "M.A. B.Ed",
+    "post": "T.G.T.(S.St)",
+    "category": "TGT"
+  },
+  {
+    "id": 43,
+    "name": "Mrs. Sonal Kushwaha",
+    "guardian": "Mr. Raju Bhagat",
+    "qualification": "M.A. B.Ed",
+    "post": "T.G.T.(Hindi)",
+    "category": "TGT"
+  },
+  {
+    "id": 44,
+    "name": "Mr Naveen Kaushik",
+    "guardian": "Sh Mohan Parkash",
+    "qualification": "B.A. B.P.Ed.",
+    "post": "P.E.T",
+    "category": "Physical Education"
+  },
+  {
+    "id": 45,
+    "name": "Mr Sanjai Kumar",
+    "guardian": "Sh Nanak Chand",
+    "qualification": "M.A. B.P.Ed.",
+    "post": "P.E.T",
+    "category": "Physical Education"
+  },
+  {
+    "id": 46,
+    "name": "Miss. Shikha Gahlaut",
+    "guardian": "Sh. Surender Pal",
+    "qualification": "12, B.P.Ed",
+    "post": "P.E.T",
+    "category": "Physical Education"
+  },
+  {
+    "id": 47,
+    "name": "Mrs. Renu",
+    "guardian": "Sh. Joginder Pal",
+    "qualification": "M.Lib",
+    "post": "Librarian",
+    "category": "Library"
+  },
+  {
+    "id": 48,
+    "name": "Mrs Anju Sharma",
+    "guardian": "Sh Tarun Sharma",
+    "qualification": "B.A. B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 49,
+    "name": "Mrs Anuradha Goal",
+    "guardian": "Sh Narendar Kumar",
+    "qualification": "M.A.B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 50,
+    "name": "Mrs. Nisha Mor",
+    "guardian": "Sh. Kartar Singh Mor",
+    "qualification": "B.A. B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 51,
+    "name": "Mrs. Babita Singhal",
+    "guardian": "Sh. Pintoo Singhal",
+    "qualification": "M.A. B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 52,
+    "name": "Mrs. Reenu Goel",
+    "guardian": "Sh. Shravan Kumar Goel",
+    "qualification": "B.Sc. B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 53,
+    "name": "Mrs. Rekha Saini",
+    "guardian": "Sh. Pradeep Saini",
+    "qualification": "B.Com. B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 54,
+    "name": "Mrs. Meenu Malik",
+    "guardian": "Sh.Sanjay Kumar",
+    "qualification": "B.Com. B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 55,
+    "name": "Mrs. Geeta Singh",
+    "guardian": "Sh. Krishan Pal Singh",
+    "qualification": "B.Sc. B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 56,
+    "name": "Mrs. Kiran Aery",
+    "guardian": "Sh. Manmohan Aery",
+    "qualification": "M.A B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 57,
+    "name": "Mrs. Mamta Sharma",
+    "guardian": "Sh. Dhiraj Sharma",
+    "qualification": "M.A,B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 58,
+    "name": "Mrs. Anjali Aggarwal",
+    "guardian": "Sh. Pawan Aggarwal",
+    "qualification": "M.A.,B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 59,
+    "name": "Ms. Parul",
+    "guardian": "Sh. R.S.Bhadauria",
+    "qualification": "M.Sc. B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 60,
+    "name": "Mrs. Hema Sharma",
+    "guardian": "Sh. Jagdish Sharma",
+    "qualification": "M.A.B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 61,
+    "name": "Mrs. Anamika Sadhuka",
+    "guardian": "Sh. Sanjay Sadhuka",
+    "qualification": "M.Com, B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 62,
+    "name": "Ms. Shushma",
+    "guardian": "Sh. Hari Chand",
+    "qualification": "B.Com B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 63,
+    "name": "Mrs. Gunjan Verma",
+    "guardian": "Sh. Rajesh Verma",
+    "qualification": "B.Sc. B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 64,
+    "name": "Mrs. Km. Jyotsna",
+    "guardian": "Sh. Dharmendra Ku. Tiwari",
+    "qualification": "M. A.B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 65,
+    "name": "Mrs. Sangeeta Amoli",
+    "guardian": "Sh. Prashant Prasad",
+    "qualification": "B.Sc. B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 66,
+    "name": "Mrs. Sonia Sharma",
+    "guardian": "Sh. Pankaj Sharma",
+    "qualification": "B.A B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 67,
+    "name": "Mrs. Maya Singh",
+    "guardian": "Sh. Vinod Singh",
+    "qualification": "M.A.. B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 68,
+    "name": "Ms. Seema",
+    "guardian": "Sh. Jagannath Singh",
+    "qualification": "B.A B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 69,
+    "name": "Mrs. Ritu Chopra",
+    "guardian": "Sh. Prashant Chopra",
+    "qualification": "B.Com B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 70,
+    "name": "Mrs. Smita Jha",
+    "guardian": "Sh. Amarendra Choudhary",
+    "qualification": "M.Sc. B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 71,
+    "name": "Mrs. Sonia Ballagan",
+    "guardian": "Mr. Vineet Ballagan",
+    "qualification": "M.A B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 72,
+    "name": "Mrs. Shikha Sharda",
+    "guardian": "Mr. Rohit Mehta",
+    "qualification": "B,Sc. B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 73,
+    "name": "Miss Hemlata Sharma",
+    "guardian": "Sh. Baldev",
+    "qualification": "M.com B.Ed",
+    "post": "Nursery Teacher",
+    "category": "Pre-Primary"
+  },
+  {
+    "id": 74,
+    "name": "Mrs. Pushpa Sinha",
+    "guardian": "Sh. Ashok Kumar",
+    "qualification": "B.Sc. B.Ed.",
+    "post": "Nursery Teacher",
+    "category": "Pre-Primary"
+  },
+  {
+    "id": 75,
+    "name": "Mrs. Bhawna Singal",
+    "guardian": "Mr. Bhupesh Singal",
+    "qualification": "M.Com , B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 76,
+    "name": "Mrs. Nitasha",
+    "guardian": "Mr. Ashutosh Sharma",
+    "qualification": "M.A.B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 77,
+    "name": "Mrs. Pooja Dobhal",
+    "guardian": "Mr. Pradeep Kumar Dobhal",
+    "qualification": "B.A B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 78,
+    "name": "Mrs. Neha Chauhan",
+    "guardian": "Mr. Puran Chauhan",
+    "qualification": "M. A.B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 79,
+    "name": "Mrs. Rita Sharma",
+    "guardian": "Mr. Manoj Kumar Sharma",
+    "qualification": "M.A. B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 80,
+    "name": "Mrs. Mamta Rani",
+    "guardian": "Mr. Rajesh Kumar",
+    "qualification": "B.A B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 81,
+    "name": "Mrs. Divya Maheshwari",
+    "guardian": "Mr. Ankit Maheshwari",
+    "qualification": "M.Sc B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 82,
+    "name": "Mrs. Shivani Patel",
+    "guardian": "Mr. Sumit Kumar",
+    "qualification": "M.A. B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 83,
+    "name": "Mrs. Sakshi Bhola",
+    "guardian": "Mr. Balkrishan Bhola",
+    "qualification": "M.Sc.B.Ed.",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 84,
+    "name": "Mrs. Kajal Mittal",
+    "guardian": "Mr. Ankit Garg",
+    "qualification": "B.A.B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 85,
+    "name": "Ms. Princi Rai",
+    "guardian": "Mr. Krishan Rai",
+    "qualification": "B.A.B.Ed.",
+    "post": "Primary Teacher",
+    "category": "PRT"
+  },
+  {
+    "id": 86,
+    "name": "Ms. Anushka Yadav",
+    "guardian": "Mr. Gajender Singh",
+    "qualification": "M.A. B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 87,
+    "name": "Mrs. Suman Thadani",
+    "guardian": "Sh. Sudhir Thadani",
+    "qualification": "B.A.G NIIT",
+    "post": "Comp.Teacher",
+    "category": "Computer Science"
+  },
+  {
+    "id": 88,
+    "name": "Mrs. Sonu Khanna",
+    "guardian": "Sh. Yogesh Kumar",
+    "qualification": "M.C.A",
+    "post": "Comp.Teacher",
+    "category": "Computer Science"
+  },
+  {
+    "id": 89,
+    "name": "Mrs. Bhupinder Kaur",
+    "guardian": "Mr. Maneet Singh",
+    "qualification": "M.sc in comp.sc., B.Ed",
+    "post": "Comp.Teacher",
+    "category": "Computer Science"
+  },
+  {
+    "id": 90,
+    "name": "Mrs. Preeti Sachdeva",
+    "guardian": "Mr. Nalin Sachdeva",
+    "qualification": "B.C.A.",
+    "post": "Comp.Teacher",
+    "category": "Computer Science"
+  },
+  {
+    "id": 91,
+    "name": "Mrs. Geetu",
+    "guardian": "Mr. Ashish Kumar Verma",
+    "qualification": "M. Tech.",
+    "post": "Comp.Teacher",
+    "category": "Computer Science"
+  },
+  {
+    "id": 92,
+    "name": "Mrs. Geetika Saini",
+    "guardian": "Mr. Himanshu Saini",
+    "qualification": "B.A., B.Ed",
+    "post": "Ass. P. P.Teacher",
+    "category": "Pre-Primary"
+  },
+  {
+    "id": 93,
+    "name": "Mrs. Anjana Bhati",
+    "guardian": "Mr. Rajesh Bhati",
+    "qualification": "B.A., B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 94,
+    "name": "Ms. Yogyata",
+    "guardian": "Mr. Mukesh Kumar",
+    "qualification": "B.A., B.Ed",
+    "post": "P.R.T",
+    "category": "PRT"
+  },
+  {
+    "id": 95,
+    "name": "Mrs. Pooja",
+    "guardian": "Mr. Amit Badhwar",
+    "qualification": "M.Sc., B.Ed",
+    "post": "Comp.Teacher",
+    "category": "Computer Science"
+  }
+]

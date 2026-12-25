@@ -1,0 +1,348 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-forest-950: #091c15;
+  --color-forest-900: #0f2e22;
+  --color-forest-800: #153a2b;
+  --color-forest-700: #1d4e3a;
+  --color-forest-600: #296b50;
+  --color-forest-100: #e5efe9;
+  --color-forest-50: #f2f7f4;
+
+  --color-gold-600: #a47921;
+  --color-gold-500: #c89b3c;
+  --color-gold-400: #dfb95e;
+  --color-gold-300: #eed48f;
+  --color-gold-100: #f9f1dc;
+
+  --color-maroon-800: #55181c;
+  --color-maroon-700: #6e2328;
+  --color-maroon-600: #8c3036;
+  --color-maroon-100: #f6e7e8;
+
+  --color-ivory-50: #fdfbf7;
+  --color-ivory-100: #faf7f2;
+  --color-ivory-200: #f1ece2;
+  --color-ivory-300: #e4dccb;
+
+  --color-ink-900: #16211c;
+  --color-ink-700: #33423b;
+  --color-ink-500: #56665f;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+    background-color: #faf7f2;
+    color: #16211c;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  /* Prevent iOS Safari auto-zoom on focused form inputs */
+  @media (max-width: 767px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px;
+    }
+  }
+
+  body {
+    overflow-x: clip;
+    min-height: 100svh;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Subtle editorial paper grain */
+.surface-grain {
+  background-image:
+    radial-gradient(rgba(15, 46, 34, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(200, 155, 60, 0.035) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Heritage architectural grid pattern for dark sections */
+.heritage-grid {
+  background-image:
+    linear-gradient(to right, rgba(223, 185, 94, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(223, 185, 94, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Modern Announcement Ticker (pause on hover / focus / reduced motion) */
+@keyframes mps-ticker {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: mps-ticker 38s linear infinite;
+}
+
+.ticker-wrap:hover .ticker-track,
+.ticker-wrap:focus-within .ticker-track {
+  animation-play-state: paused;
+}
+
+/* Smooth fade edges on Notices ticker so text dissolves softly into the edge */
+.ticker-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 94%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+}
+
+/* Accessible Responsive Data Table (container-query adaptive stacked layout per modern-web-guidance) */
+.mps-table-wrap {
+  container-type: inline-size;
+  container-name: tablewrap;
+  overflow-x: auto;
+  border-radius: 1rem;
+  border: 1px solid #e4dccb;
+  background: #fdfbf7;
+}
+
+.mps-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.925rem;
+}
+
+.mps-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #0f2e22;
+  color: #faf7f2;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.875rem 1rem;
+  white-space: nowrap;
+  border-bottom: 2px solid #c89b3c;
+}
+
+.mps-table tbody td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #ede6d8;
+  vertical-align: top;
+}
+
+.mps-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.mps-table tbody tr:hover td {
+  background: #f5f0e6;
+}
+
+@container tablewrap (max-width: 640px) {
+  .mps-table-stack thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .mps-table-stack,
+  .mps-table-stack tbody,
+  .mps-table-stack tr,
+  .mps-table-stack td {
+    display: block;
+    width: 100%;
+  }
+  .mps-table-stack tr {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid #e4dccb;
+    background: #fdfbf7;
+  }
+  .mps-table-stack tr:nth-child(even) {
+    background: #f9f5ee;
+  }
+  .mps-table-stack tbody td {
+    padding: 0.3rem 0;
+    border-bottom: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    text-align: right;
+  }
+  .mps-table-stack tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #0f2e22;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    flex-shrink: 0;
+  }
+}
+
+/* Native Scroll-Snap Swipeable Mobile Navigation Drawer (modern-web-guidance) */
+.mps-drawer {
+  --drawer-width: min(21.5rem, 86dvw, 100dvw - 24px);
+  --drawer-backdrop: 0;
+  inset: 0;
+  width: 100dvw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  overflow: visible;
+}
+
+.mps-drawer::backdrop {
+  background: #091c15;
+  opacity: calc(var(--drawer-backdrop) * 0.65);
+  backdrop-filter: blur(2px);
+}
+
+.mps-drawer-scroller {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--drawer-width) 100%;
+  overflow-x: scroll;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+
+.mps-drawer-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mps-drawer-scroller {
+    scroll-behavior: smooth;
+  }
+}
+
+.mps-drawer-scroller::after {
+  content: "";
+  scroll-snap-align: end;
+}
+
+.mps-drawer-sheet {
+  height: 100svh;
+  overflow-y: auto;
+  scroll-snap-align: start;
+  scrollbar-width: thin;
+  background: #0f2e22;
+  color: #faf7f2;
+  border-right: 1px solid rgba(200, 155, 60, 0.25);
+  box-shadow: 0 25px 60px rgba(9, 28, 21, 0.45);
+}
+
+@supports (animation-timeline: scroll()) {
+  .mps-drawer {
+    timeline-scope: --mps-drawer-fade;
+    animation: mps-drawer-backdrop-fade linear both;
+    animation-timeline: --mps-drawer-fade;
+  }
+  .mps-drawer-scroller {
+    scroll-timeline: --mps-drawer-fade x;
+  }
+  @property --drawer-backdrop {
+    syntax: '<number>';
+    inherits: true;
+    initial-value: 0;
+  }
+  @keyframes mps-drawer-backdrop-fade {
+    0% { --drawer-backdrop: 1; }
+    100% { --drawer-backdrop: 0; }
+  }
+}
+
+/* Custom elegant scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1ece2;
+}
+::-webkit-scrollbar-thumb {
+  background: #b9ad97;
+  border-radius: 999px;
+  border: 2px solid #f1ece2;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #153a2b;
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Safe area helper for mobile bottom dock */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Subtle gold hairline underline hover */
+.gold-link {
+  position: relative;
+}
+.gold-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1.5px;
+  background: #c89b3c;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gold-link:hover::after,
+.gold-link:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
